@@ -1,0 +1,9 @@
+class IUserInfoModel():
+    UserId: int
+    Email: str
+    Password: str
+    MobileNo: int
+    PhoneNo: int
+    Address: str
+    City: str
+    State: str
